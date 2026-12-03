@@ -18,7 +18,7 @@ jobs:
         run: |
           M=android/app/src/main/AndroidManifest.xml
           sed -i 's#<application#<uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>\n    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>\n    <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>\n    <uses-permission android:name="android.permission.VIBRATE"/>\n    <application#' $M
-      name: Pasang plugin suara alarm
+      - name: Pasang plugin suara alarm
   run: |
     echo "Memeriksa file Java..."
     ls -lah native/android/
